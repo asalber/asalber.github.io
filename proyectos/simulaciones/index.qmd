@@ -1,0 +1,23 @@
+---
+title: "Simulaciones estdísticas"
+description: "Aplicación web interactiva realizar simulaciones de distintos procesos estadísticos aleatorios."
+date: 2026-10-15
+categories: [R, Shiny]
+image: featured.png
+---
+
+![](featured.png){.featured-image fig-alt="Simulaciones estadísticas"}
+
+[Acceso a la aplicación](https://nube.aprendeconalf.es/shiny/estadistica-simulaciones/){.btn .btn-purple role="button"}
+
+## ¿Qué es Simulaciones estdísticas?
+
+Simulaciones estdísticas es una aplicación web interactiva que permite realizar simulaciones de distintos procesos estadísticos aleatorios, explorando cómo se comportan los resultados al variar los parámetros del proceso.
+
+Los procesos estadísticos que se simulan son:
+
+- Ley de los grandes números
+- Ley de los casos raros
+- Teorema central del límite
+- Intervalos de confianza
+- Contrastes de hipótesis

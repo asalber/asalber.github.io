@@ -1,85 +1,14 @@
 [
   {
-    "listing": "/proyectos/index.html",
-    "items": [
-      "/proyectos/distribuciones/index.html",
-      "/proyectos/rubricas/index.html",
-      "/proyectos/rkteaching/index.html"
-    ]
-  },
-  {
-    "listing": "/post/index.html",
-    "items": [
-      "/post/nueva-web/index.html",
-      "/post/aprendizaje-automatico-r/index.html",
-      "/post/quarto-documentos-cientificos/index.html",
-      "/post/manual-julia/index.html",
-      "/post/presentacion-julia-seminario/index.html",
-      "/post/manual-latex/index.html",
-      "/post/estudios-estadisticos-r/index.html",
-      "/post/chuletas/index.html",
-      "/post/epidemiologia-pandemias/index.html",
-      "/post/curso-git/index.html",
-      "/post/manual-supervivencia-grados/index.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/post/nueva-web/index.html",
-      "/post/aprendizaje-automatico-r/index.html",
-      "/post/quarto-documentos-cientificos/index.html",
-      "/post/manual-julia/index.html",
-      "/post/presentacion-julia-seminario/index.html",
-      "/post/manual-latex/index.html",
-      "/post/estudios-estadisticos-r/index.html",
-      "/post/chuletas/index.html",
-      "/post/epidemiologia-pandemias/index.html",
-      "/post/curso-git/index.html",
-      "/post/manual-supervivencia-grados/index.html",
-      "/proyectos/distribuciones/index.html",
-      "/proyectos/rubricas/index.html",
-      "/proyectos/rkteaching/index.html"
-    ]
-  },
-  {
-    "listing": "/docencia/r/index.html",
+    "listing": "/docencia/spss/index.html",
     "items": []
   },
   {
-    "listing": "/docencia/python/index.html",
+    "listing": "/docencia/quarto/index.html",
     "items": []
   },
   {
-    "listing": "/docencia/julia/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/git/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/estadistica/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/aprendizaje-automatico/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/analisis/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/calculo/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/epidemiologia/index.html",
-    "items": []
-  },
-  {
-    "listing": "/docencia/geogebra/index.html",
+    "listing": "/docencia/latex/index.html",
     "items": []
   },
   {
@@ -101,16 +30,89 @@
     ]
   },
   {
-    "listing": "/docencia/latex/index.html",
+    "listing": "/docencia/geogebra/index.html",
     "items": []
   },
   {
-    "listing": "/docencia/quarto/index.html",
+    "listing": "/docencia/epidemiologia/index.html",
     "items": []
   },
   {
-    "listing": "/docencia/spss/index.html",
+    "listing": "/docencia/calculo/index.html",
     "items": []
+  },
+  {
+    "listing": "/docencia/analisis/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/aprendizaje-automatico/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/estadistica/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/git/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/julia/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/python/index.html",
+    "items": []
+  },
+  {
+    "listing": "/docencia/r/index.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/post/nueva-web/index.html",
+      "/post/aprendizaje-automatico-r/index.html",
+      "/post/quarto-documentos-cientificos/index.html",
+      "/post/manual-julia/index.html",
+      "/post/presentacion-julia-seminario/index.html",
+      "/post/manual-latex/index.html",
+      "/post/estudios-estadisticos-r/index.html",
+      "/post/chuletas/index.html",
+      "/post/epidemiologia-pandemias/index.html",
+      "/post/curso-git/index.html",
+      "/post/manual-supervivencia-grados/index.html",
+      "/proyectos/distribuciones/index.html",
+      "/proyectos/simulaciones/index.html",
+      "/proyectos/rubricas/index.html",
+      "/proyectos/rkteaching/index.html"
+    ]
+  },
+  {
+    "listing": "/post/index.html",
+    "items": [
+      "/post/nueva-web/index.html",
+      "/post/aprendizaje-automatico-r/index.html",
+      "/post/quarto-documentos-cientificos/index.html",
+      "/post/manual-julia/index.html",
+      "/post/presentacion-julia-seminario/index.html",
+      "/post/manual-latex/index.html",
+      "/post/estudios-estadisticos-r/index.html",
+      "/post/chuletas/index.html",
+      "/post/epidemiologia-pandemias/index.html",
+      "/post/curso-git/index.html",
+      "/post/manual-supervivencia-grados/index.html"
+    ]
+  },
+  {
+    "listing": "/proyectos/index.html",
+    "items": [
+      "/proyectos/distribuciones/index.html",
+      "/proyectos/simulaciones/index.html",
+      "/proyectos/rubricas/index.html",
+      "/proyectos/rkteaching/index.html"
+    ]
   },
   {
     "listing": "/publicaciones/index.html",

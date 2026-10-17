@@ -1,12 +1,20 @@
-- title: "Rúbricas"
-  description: "Aplicación web para la evaluación mediante rúbricas."
-  path: rubricas/index.qmd
-  image: /proyectos/proyecto-rubricas.png
-- title: "rkTeaching"
-  description: "Un paquete de R para el aprendizaje de Estadística."
-  path: rkteaching/index.qmd
-  image: /proyectos/proyecto-rkteaching.png
 - title: "Distribuciones de Probabilidad"
   description: "Aplicación web interactiva para visualizar las principales distribuciones de probabilidad discretas y continuas."
   path: distribuciones/index.qmd
   image: /proyectos/proyecto-distribuciones.png
+  order: 1
+- title: "Simulaciones estadísticas"
+  description: "Aplicación web interactiva para simular distintos procesos estadísticos aleatorios."
+  path: simulaciones/index.qmd
+  image: /proyectos/proyecto-simulaciones-estadisticas.png
+  order: 2
+- title: "Rúbricas"
+  description: "Aplicación web para la evaluación mediante rúbricas."
+  path: rubricas/index.qmd
+  image: /proyectos/proyecto-rubricas.png
+  order: 3
+- title: "rkTeaching"
+  description: "Un paquete de R para el aprendizaje de Estadística."
+  path: rkteaching/index.qmd
+  image: /proyectos/proyecto-rkteaching.png
+  order: 4
