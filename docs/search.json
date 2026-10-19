@@ -105,6 +105,188 @@
     "text": "La semana pasada participé en el seminario de innovación docente organizado por el Grupo de Innovación Docente en Modelización Matemática y Simulación Numérica (M2SINUM) de la Universidad de La Coruña.\nAllí presenté la experiencia docente de la introducción de Julia como lenguaje de computación para las prácticas de varias asignaturas (Análisis, Álgebra Lineal y Matemática Discreta) del grado de Ingeniería Matemática de la Universidad CEU San Pablo durante este curso 2023-2024. Durante la presentación se mostraron las principales razones que han motivado la elección de este lenguaje y se vió cómo utilizar Julia tanto para cálculo simbólico como numérico en distintas áreas de las Matemáticas (representación gráfica de funciones, cálculo de límites, derivadas, integrales, resolución de ecuaciones, ecuaciones diferenciales, Álgebra Lineal, etc.).\nPodéis acceder a la presentación con el siguiente enlace: Cálculo Numérico y Simbólico con Julia."
   },
   {
+    "objectID": "post/nueva-web/index.html",
+    "href": "post/nueva-web/index.html",
+    "title": "¡Nueva web!",
+    "section": "",
+    "text": "Me alegra anunciar el estreno de esta web, construida con Quarto, donde iré publicando mis materiales docentes, apuntes, ejercicios y artículos de investigación.\nHe intentado mantener la misma estructura de la web anterior, pero con un diseño más moderno y limpio, y con un mejor soporte para dispositivos móviles.\nSi detectas cualquier error o fallo en la web, por favor, avísame para poder corregirlo."
+  },
+  {
+    "objectID": "post/manual-latex/index.html",
+    "href": "post/manual-latex/index.html",
+    "title": "Manual de LaTeX",
+    "section": "",
+    "text": "\\(\\LaTeX\\) es un sistema de composición de documentos bien conocido por los matemáticos ya que facilita la escritura de fórmulas y ecuaciones y, en general, todo el proceso de creación de un documento científico o técnico.\nLo conocí cuando estudiaba la carrera de Matemáticas y quedé maravillado por su lógica y la belleza de los documentos finales. Desde entonces ha sido mi procesador de textos y nunca me ha fallado.\nLa curva de aprendizaje de \\(\\LaTeX\\) es larga y requiere bastante tiempo dominarlo, pero el tiempo invertido sin duda merece la pena. No me imagino la de horas y días que habría perdido escribiendo mi tesis doctoral en Word, tratando de colocar todo en su lugar…\nDurante mucho tiempo he querido escribir un manual para facilitar ese aprendizaje y facilitarle a los principiantes los conocimientos básicos para empezar a componer sus propios documentos, pero hasta finales de este curso no he tenido tiempo para ponerme con ello. Por fin, he podido escribir este breve y modesto manual que espero os ayude a descubrir y a enamoraros del maravilloso mundo de \\(\\LaTeX\\).\nPodéis acceder al manual en el siguiente enlace: https://aprendeconalf.es/latex-manual/"
+  },
+  {
+    "objectID": "post/index.html",
+    "href": "post/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Ordenar por\n      Por defecto\n      \n        Título\n      \n      \n        Fecha - Más antiguo\n      \n      \n        Fecha - Más reciente\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nPreguntas clave para el periodismo de datos\n\n\n\nEstadística\n\nPeriodismo\n\n\n\nQué preguntas hacerse antes de dar por buena una conclusión basada en datos.\n\n\n\n\n\n14 oct 2026\n\n16 minutos\n\n\n\n\n\n\n\n\n\n\n\n¡Nueva web!\n\n\n\nNoticias\n\nQuarto\n\n\n\nEstreno web hecha con Quarto para compartir mis materiales docentes y publicaciones.\n\n\n\n\n\n13 jul 2026\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nPrácticas de Aprendizaje Automático con R\n\n\n\nAprendizaje Automático\n\nR\n\n\n\nNueva colección de prácticas de Aprendizaje Automático con R, orientadas a Ciencias de la Salud.\n\n\n\n\n\n1 jun 2025\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nDocumentos científicos con Quarto\n\n\n\nQuarto\n\nManual\n\n\n\nPor qué he dejado LaTeX por Quarto para escribir documentos científicos y técnicos.\n\n\n\n\n\n13 mar 2024\n\n2 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de Julia\n\n\n\nJulia\n\nManual\n\n\n\nIntroducción a Julia, un lenguaje tan sencillo como Python o R pero con la velocidad de C.\n\n\n\n\n\n28 jul 2023\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nCálculo numérico y simbólico con Julia\n\n\n\nJulia\n\nMatemáticas\n\n\n\nPresentación sobre el uso de Julia para cálculo simbólico y numérico en un seminario de innovación docente.\n\n\n\n\n\n28 jul 2023\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de LaTeX\n\n\n\nLaTeX\n\nManual\n\n\n\nIntroducción breve a LaTeX para quienes se inician en la composición de documentos científicos.\n\n\n\n\n\n14 sept 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nTipos de estudios estadísticos\n\n\n\nEstadística\n\nR\n\n\n\nGuía de los principales tipos de estudios estadísticos, con ejemplos prácticos en R.\n\n\n\n\n\n11 mar 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nHojas de fórmulas de Estadística y Cálculo\n\n\n\nEstadística\n\nCálculo\n\n\n\nDos chuletas de referencia rápida con las principales fórmulas de Cálculo y Estadística.\n\n\n\n\n\n23 ene 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nEpidemiología para tiempos de pandemia\n\n\n\nEstadística\n\nEpidemiología\n\n\n\nConceptos básicos de Epidemiología para entender mejor la información sobre enfermedades como la COVID-19.\n\n\n\n\n\n9 nov 2021\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nCurso de Git\n\n\n\nGit\n\nManual\n\n\n\nIntroducción al sistema de control de versiones más usado del mundo.\n\n\n\n\n\n27 sept 2020\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de supervivencia para grados\n\n\n\nDocencia\n\n\n\nConsejos prácticos para aprovechar al máximo tus estudios de grado, especialmente en primer curso.\n\n\n\n\n\n15 sept 2020\n\n13 minutos\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "post/epidemiologia-pandemias/index.html",
+    "href": "post/epidemiologia-pandemias/index.html",
+    "title": "Epidemiología para tiempos de pandemia",
+    "section": "",
+    "text": "Debido a la epidemia provocada por el coronavirus, la Epidemiología se ha convertido en una de las ramas de la medicina que más interés despiertan.\nEn estos tiempos de pandemia un montón de términos técnicos de la Epidemiología se han convertido en lugares comunes gracias a los medios de comunicación. Sin embargo, muchos de estos términos se utilizan de manera errónea, incluso por los propios medios de comunicación, y generan confusión para la población no experta.\nPor ello, y con motivo de la Semana de la Ciencia y la Innovación de Madrid 2021, he preparado un tutorial para explicar al público en general los principales conceptos epidemiológicos usados en el control de enfermedades como la COVID e ilustrar su uso con ejemplos de aplicación.\nPodéis acceder a él en el siguiente enlace: Tutorial de Epidemiología"
+  },
+  {
+    "objectID": "post/chuletas/index.html",
+    "href": "post/chuletas/index.html",
+    "title": "Hojas de fórmulas de Estadística y Cálculo",
+    "section": "",
+    "text": "A partir de ahora están disponibles varias hojas de fórmulas de cálculo y Estadística.\nEstas hojas contienen un resumen con las principales fórmulas utilizadas en Cálculo y Estadística.\nLas hojas de cálculo pueden descargarse desde los siguientes enlaces:\n\nHoja de fórmulas de Cálculo\nHoja de fórmulas de Estadística\n\nEstaría muy agradecido si me informáis de cualquier error que detectéis en estas hojas."
+  },
+  {
+    "objectID": "docencia/r/index.html",
+    "href": "docencia/r/index.html",
+    "title": "R",
+    "section": "",
+    "text": "Manual\n\n\nIntroducción a la programación con R para el análisis de datos.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios resueltos de análisis de datos con R.\n\n\n\n\n\n\n\n\n\n\nEjercicios con rkTeaching\n\n\nEjercicios de Bioestadística con R y el paquete rkTeaching.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/python/index.html",
+    "href": "docencia/python/index.html",
+    "title": "Python",
+    "section": "",
+    "text": "Manual\n\n\nIntroducción a la programación con Python con ejemplos.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios de programación con Python con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Programación con Python de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nTrabajos\n\n\nTrabajos de Programación con Python de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nTerminal\n\n\nManejo de la terminal en sistemas Windows, Mac y Linux.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/julia/index.html",
+    "href": "docencia/julia/index.html",
+    "title": "Julia",
+    "section": "",
+    "text": "Manual\n\n\nIntroducción a la programación con Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nDemos\n\n\nDemostraciones de cálculo científico con Julia.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/git/index.html",
+    "href": "docencia/git/index.html",
+    "title": "Git",
+    "section": "",
+    "text": "Manual\n\n\nManual de control de versiones con Git.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nEjercicios prácticos ressueltos de control de versiones con Git.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/estadistica/index.html",
+    "href": "docencia/estadistica/index.html",
+    "title": "Estadística",
+    "section": "",
+    "text": "Manual\n\n\nLa Estadística al alcance de todos, orientado a la Bioestadística.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nProblemas de Bioestadística con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nPrácticas de Estadística con R.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Bioestadística con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística Bayesiana\n\n\nManual de Estadística Bayesiana con R y Stan.\n\n\n\n\n\n\n\n\n\n\n\n\nTipos de estudios estadísticos\n\n\nTipos de estudios estadísticos más habituales. Diseño, análisis e implementación con R.\n\n\n\n\n\n\n\n\n\n\nFórmulas\n\n\nHoja de fórmulas de Estadística y Probabilidad y tablas estadísticas.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/derive/index.html",
+    "href": "docencia/derive/index.html",
+    "title": "Derive",
+    "section": "",
+    "text": "Repositorio de ejercicios (Cálculo con Derive)\n\nColección de ejercicios de Cálculo resueltos utilizando el software Derive."
+  },
+  {
+    "objectID": "docencia/derive/index.html#materiales",
+    "href": "docencia/derive/index.html#materiales",
+    "title": "Derive",
+    "section": "",
+    "text": "Repositorio de ejercicios (Cálculo con Derive)\n\nColección de ejercicios de Cálculo resueltos utilizando el software Derive."
+  },
+  {
+    "objectID": "docencia/aprendizaje-automatico/index.html",
+    "href": "docencia/aprendizaje-automatico/index.html",
+    "title": "Aprendizaje Automático",
+    "section": "",
+    "text": "Prácticas con Julia\n\n\nPrácticas de Aprendizaje Automático con ejercicios resueltos en Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas con R\n\n\nPrácticas de Aprendizaje Automático con ejercicios resueltos en R.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "contacto.html",
+    "href": "contacto.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "📧 asalber@ceu.es\n🏢 Despacho 218, Edificio C — Universidad CEU San Pablo, Urbanización Montepríncipe s/n, Madrid\n🕐 Tutorías: lunes y miércoles de 12:30 a 13:30\n\n\n\nVer mapa más grande"
+  },
+  {
+    "objectID": "docencia/analisis/index.html",
+    "href": "docencia/analisis/index.html",
+    "title": "Análisis",
+    "section": "",
+    "text": "Manual\n\n\nIntroducción al Análisis Matemático de variable real con ejemplos y aplicaciones.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nProblemas resueltos de Análisis Matemático de variable real.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nPrácticas de Análisis Matemático de Variable Real con ejercicios resueltos en Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes resueltos de Análisis Matemático de variable Real del grado de Ingeniería Matemática.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/calculo/index.html",
+    "href": "docencia/calculo/index.html",
+    "title": "Cálculo",
+    "section": "",
+    "text": "Manual\n\n\nAprende a aplicar el Cálculo sin sufrir.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Cálculo de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\nFórmulas\n\n\nHoja de fórmulas, derivadas, integrales y trigonometría.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/epidemiologia/index.html",
+    "href": "docencia/epidemiologia/index.html",
+    "title": "Epidemiología",
+    "section": "",
+    "text": "Epidemiología\n\n\nManual de Estadística para Epidemiología\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/geogebra/index.html",
+    "href": "docencia/geogebra/index.html",
+    "title": "Geogebra",
+    "section": "",
+    "text": "Prácticas\n\n\nPrácticas de Cálculo con Geogebra.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/index.html",
+    "href": "docencia/index.html",
+    "title": "Docencia",
+    "section": "",
+    "text": "Análisis\n\n\nAnálisis Matemático de Variable Real: apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\nAprendizaje Automático\n\n\nPrácticas de Aprendizaje Automático en Julia y R.\n\n\n\n\n\n\n\n\n\n\nCálculo\n\n\nCálculo en una y varias variables: apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\nDerive\n\n\nCálculo con Derive: ejercicios resueltos.\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística\n\n\nApuntes, ejercicios resueltos, prácticas y exámenes de Estadística.\n\n\n\n\n\n\n\n\n\n\n\n\nGeogebra\n\n\nPrácticas de Cálculo con GeoGebra.\n\n\n\n\n\n\n\n\n\n\nGit\n\n\nGestión de versiones con Git.\n\n\n\n\n\n\n\n\n\n\nJulia\n\n\nProgramación con Julia: apuntes y demostraciones.\n\n\n\n\n\n\n\n\n\n\nLaTeX\n\n\nComposición de textos matemáticos con LaTeX: apuntes y ejercicios.\n\n\n\n\n\n\n\n\n\n\n\n\nPython\n\n\nProgramación en Python: Apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\n\nElaboración de documentos científicos con Quarto.\n\n\n\n\n\n\n\n\n\n\nR\n\n\nAnálisis de datos con R: apuntes y ejercicios.\n\n\n\n\n\n\n\n\n\n\nSPSS\n\n\nBioestadística aplicada con SPSS.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/latex/index.html",
+    "href": "docencia/latex/index.html",
+    "title": "LaTeX",
+    "section": "",
+    "text": "Manual\n\n\nIntroducción a la composición de textos científicos con LaTeX.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios resueltos para practicar la composición de textos con LaTeX.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/quarto/index.html",
+    "href": "docencia/quarto/index.html",
+    "title": "Quarto",
+    "section": "",
+    "text": "Quarto es un sistema moderno de creación de documentos dinámicos, informes, presentaciones, libros y sitios web a partir de texto plano, especialmente diseñado para la elaboración de documentos científicos y técnicos.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nElaboración de textos científicos\n\n\nElaboración de documentos científicos y técnicos con Quarto.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "docencia/spss/index.html",
+    "href": "docencia/spss/index.html",
+    "title": "SPSS",
+    "section": "",
+    "text": "Bioestadística Aplicada con SPSS\n\n\nLibro que presenta las técnicas de estadística descriptiva e inferencial con SPSS, con ejemplos de Ciencias de la Salud desarrollados paso a paso.\n\n\n\n\n\n\n\n\n\n\nPrácticas de Bioestadística con SPSS\n\n\nPrácticas de Bioestadística con SPSS con ejercicios resueltos.\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "post/aprendizaje-automatico-r/index.html",
+    "href": "post/aprendizaje-automatico-r/index.html",
+    "title": "Prácticas de Aprendizaje Automático con R",
+    "section": "",
+    "text": "Me alegra anunciar que ya está disponible una nueva sección sobre Aprendizaje Automático donde he publicado una colección de prácticas de aprendizaje automático con R orientadas sobre todo a Ciencias de la Salud, aunque también pueden ser de utilidad para otros campos.\nHan sido muchas las personas que me han escrito para pedir que añadiese materiales sobre aprendizaje automático a la web, y por fin he podido dedicar un tiempo a crear esta sección, que sin duda está ahora muy de moda.\nEn esta sección se pueden encontrar ejercicios prácticos de aprendizaje supervisado y no supervisado, utilizando el paquete tidymodels de R. Cada práctica incluye, como es habitual, ejercicios resueltos y ejercicios propuestos para poner a prueba los conocimientos adquiridos.\nEn un futuro no lejano espero poder incluir más prácticas de aprendizaje automático con otros lenguajes como Python o Julia.\nEspero que os sea útil."
+  },
+  {
+    "objectID": "post/curso-git/index.html",
+    "href": "post/curso-git/index.html",
+    "title": "Curso de Git",
+    "section": "",
+    "text": "¿Conoces Git?\nSi no lo conoces deberías, porque no importa a lo que te dediques, una vez aprendas a usarlo no podrás vivir sin él.\nGit es el sistema de control de versiones más usado en el mundo. Pero, ¿qué es un sistema de control de versiones? Pues es una aplicación que permite gestionar los cambios que se realizan sobre los elementos de un proyecto o repositorio, guardando así versiones del mismo en todas sus fases de desarrollo. No importa el contenido de tu carpeta o repositorio, ya sean documentos, hojas de cálculo, fotos, páginas web o código en un lenguaje de programación, con git podrás tener un control absoluto sobre los cambios en tu repositorio: qué cambios se hicieron, cuándo, quién los hizo, e incluso podrás volver a versiones anteriores del repositorio.\nRecientemente he dado un curso de programación y he tenido que preparar un mini curso de Git que pongo a vuestra disposición. Podéis acceder al curso en los siguientes enlaces:\n\nManual de Git\nEjercicios de Git\n\nEspero que os sean muy útiles.\nComo siempre, agradezco que aviséis de cualquier error que encontréis."
+  },
+  {
+    "objectID": "post/estudios-estadisticos-r/index.html",
+    "href": "post/estudios-estadisticos-r/index.html",
+    "title": "Tipos de estudios estadísticos",
+    "section": "",
+    "text": "Acabo de publicar una guía básica con los principales tipos de estudios estadísticos y ejemplos realizados con el programa de análisis de datos R.\nUna de las preguntas más recurrentes de suelen hacerme mis compañeros cuando están realizando un estudio de investigación es ¿qué tipo de estudio estadístico tengo que aplicar?. Con esta guía pretendo ayudar a encontrar la respuesta a todos aquellos que se hagan esta pregunta.\nEn esta guía no se abordan todos los tipos de estudios estadísticos que existen, pero si lo más habituales, dependiendo del objetivo perseguido, el número de variables que intervienen y el tipo de estas variables. Para facilitar la comprensión de cada tipo de estudio se muestra un ejemplo sencillo implementado con R.\nEspero que os sea útil."
+  },
+  {
+    "objectID": "post/manual-julia/index.html",
+    "href": "post/manual-julia/index.html",
+    "title": "Manual de Julia",
+    "section": "",
+    "text": "Julia es un lenguaje de programación moderno que se caracteriza por ser tan sencillo de aprender como Python o R, pero que es tan rápido como C, lo que lo convierte en una opción muy interesante para realizar cálculos que tienen un alto coste computacional.\nDurante el curso 2022-2023 hemos introducido Julia como uno de los lenguajes de programación básicos en el grado de Ingeniería Matemática y por tal motivo he preparado un pequeño manual de introducción a Julia.\nPodéis acceder a él con el siguiente enlace: Manual de Julia.\nEspero que os resulte útil."
+  },
+  {
     "objectID": "post/manual-supervivencia-grados/index.html",
     "href": "post/manual-supervivencia-grados/index.html",
     "title": "Manual de supervivencia para grados",
@@ -189,186 +371,130 @@
     "text": "Revisa regularmente estos consejos\nPor último, no te olvides de revisar y refrescar estos consejos."
   },
   {
-    "objectID": "post/manual-julia/index.html",
-    "href": "post/manual-julia/index.html",
-    "title": "Manual de Julia",
+    "objectID": "post/preguntas-periodismo-datos/index.html",
+    "href": "post/preguntas-periodismo-datos/index.html",
+    "title": "Preguntas clave para el periodismo de datos",
     "section": "",
-    "text": "Julia es un lenguaje de programación moderno que se caracteriza por ser tan sencillo de aprender como Python o R, pero que es tan rápido como C, lo que lo convierte en una opción muy interesante para realizar cálculos que tienen un alto coste computacional.\nDurante el curso 2022-2023 hemos introducido Julia como uno de los lenguajes de programación básicos en el grado de Ingeniería Matemática y por tal motivo he preparado un pequeño manual de introducción a Julia.\nPodéis acceder a él con el siguiente enlace: Manual de Julia.\nEspero que os resulte útil."
+    "text": "Cuando un periodista lee un estudio, un informe o una nota de prensa con cifras, o cuando escribe un artículo basado en datos, debería plantearse una serie de preguntas antes de dar por buena una conclusión. Desde el punto de vista estadístico, la mayoría de los errores que se cometen al informar con datos no se deben a fallos de cálculo, sino a no haberse hecho alguna de estas preguntas.\nEste documento recoge las preguntas más importantes, agrupadas en cuatro bloques:\nPara cada pregunta se explica el riesgo de no responderla y se da un ejemplo sencillo."
   },
   {
-    "objectID": "post/estudios-estadisticos-r/index.html",
-    "href": "post/estudios-estadisticos-r/index.html",
-    "title": "Tipos de estudios estadísticos",
-    "section": "",
-    "text": "Acabo de publicar una guía básica con los principales tipos de estudios estadísticos y ejemplos realizados con el programa de análisis de datos R.\nUna de las preguntas más recurrentes de suelen hacerme mis compañeros cuando están realizando un estudio de investigación es ¿qué tipo de estudio estadístico tengo que aplicar?. Con esta guía pretendo ayudar a encontrar la respuesta a todos aquellos que se hagan esta pregunta.\nEn esta guía no se abordan todos los tipos de estudios estadísticos que existen, pero si lo más habituales, dependiendo del objetivo perseguido, el número de variables que intervienen y el tipo de estas variables. Para facilitar la comprensión de cada tipo de estudio se muestra un ejemplo sencillo implementado con R.\nEspero que os sea útil."
+    "objectID": "post/preguntas-periodismo-datos/index.html#de-dónde-proceden-los-datos-y-quién-los-ha-producido",
+    "href": "post/preguntas-periodismo-datos/index.html#de-dónde-proceden-los-datos-y-quién-los-ha-producido",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿De dónde proceden los datos y quién los ha producido?",
+    "text": "¿De dónde proceden los datos y quién los ha producido?\nLo primero es identificar la fuente: un organismo oficial de estadística, un centro de investigación, una empresa, un partido político, un lobby… También conviene saber si los datos se recogieron con ese propósito o se están reutilizando para otro distinto, y si es posible acceder a ellos (datos abiertos) y a la metodología del estudio (transparencia y reproducibilidad).\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nDar credibilidad a cifras producidas por quien tiene interés en un resultado concreto, o que no se pueden verificar porque no se publican los datos ni la metodología.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nUna empresa de bebidas energéticas publica un estudio según el cual “el 85 % de los estudiantes rinde mejor tras consumir cafeína”. Antes de publicarlo habría que saber quién financió el estudio, cómo se midió el rendimiento, con cuántos estudiantes y si hubo grupo de comparación."
   },
   {
-    "objectID": "post/curso-git/index.html",
-    "href": "post/curso-git/index.html",
-    "title": "Curso de Git",
-    "section": "",
-    "text": "¿Conoces Git?\nSi no lo conoces deberías, porque no importa a lo que te dediques, una vez aprendas a usarlo no podrás vivir sin él.\nGit es el sistema de control de versiones más usado en el mundo. Pero, ¿qué es un sistema de control de versiones? Pues es una aplicación que permite gestionar los cambios que se realizan sobre los elementos de un proyecto o repositorio, guardando así versiones del mismo en todas sus fases de desarrollo. No importa el contenido de tu carpeta o repositorio, ya sean documentos, hojas de cálculo, fotos, páginas web o código en un lenguaje de programación, con git podrás tener un control absoluto sobre los cambios en tu repositorio: qué cambios se hicieron, cuándo, quién los hizo, e incluso podrás volver a versiones anteriores del repositorio.\nRecientemente he dado un curso de programación y he tenido que preparar un mini curso de Git que pongo a vuestra disposición. Podéis acceder al curso en los siguientes enlaces:\n\nManual de Git\nEjercicios de Git\n\nEspero que os sean muy útiles.\nComo siempre, agradezco que aviséis de cualquier error que encontréis."
+    "objectID": "post/preguntas-periodismo-datos/index.html#cuál-es-la-población-de-interés-y-a-quién-representa-la-muestra",
+    "href": "post/preguntas-periodismo-datos/index.html#cuál-es-la-población-de-interés-y-a-quién-representa-la-muestra",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Cuál es la población de interés y a quién representa la muestra?",
+    "text": "¿Cuál es la población de interés y a quién representa la muestra?\nCasi nunca se dispone de datos de toda la población, sino de una muestra. La pregunta clave es si la muestra se eligió de manera que represente a la población objeto de estudio. Una muestra es representativa cuando se ha obtenido mediante un procedimiento aleatorio (o un muestreo diseñado para ello), no cuando simplemente es grande.\nLos principales sesgos de selección son:\n\nAutoselección: participan solo quienes quieren (encuestas en redes sociales, votaciones en webs).\nCobertura: parte de la población no puede ser seleccionada (encuestas a pie de calle, encuestas solo por teléfono fijo o solo por internet).\nNo respuesta: quienes no responden son sistemáticamente distintos de quienes sí lo hacen.\nSupervivencia: solo se observan los casos que han “sobrevivido” a algún filtro.\n\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nLas conclusiones no son representativas de la población. Y este error no se corrige aumentando el tamaño de la muestra: una muestra sesgada muy grande sigue estando sesgada.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nEn las elecciones de EEUU de 1936, la revista Literary Digest encuestó a unos 2,4 millones de personas, seleccionadas a partir de listines telefónicos y registros de automóviles, y predijo una amplia victoria de Landon. Ganó Roosevelt por goleada. En aquella época tener teléfono o coche era propio de las clases acomodadas. George Gallup, con una muestra mucho más pequeña pero mejor seleccionada, acertó.\nUn periódico publica en su web una encuesta: “¿Está a favor de la nueva ley?” y el 78 % responde que no. Solo han respondido los lectores de ese periódico que, además, han querido participar, normalmente los más movilizados en contra.\n“Los edificios antiguos se construían mejor: siguen en pie después de 300 años”. Solo vemos los que han sobrevivido; los mal construidos se derrumbaron hace tiempo (sesgo de supervivencia)."
   },
   {
-    "objectID": "post/aprendizaje-automatico-r/index.html",
-    "href": "post/aprendizaje-automatico-r/index.html",
-    "title": "Prácticas de Aprendizaje Automático con R",
-    "section": "",
-    "text": "Me alegra anunciar que ya está disponible una nueva sección sobre Aprendizaje Automático donde he publicado una colección de prácticas de aprendizaje automático con R orientadas sobre todo a Ciencias de la Salud, aunque también pueden ser de utilidad para otros campos.\nHan sido muchas las personas que me han escrito para pedir que añadiese materiales sobre aprendizaje automático a la web, y por fin he podido dedicar un tiempo a crear esta sección, que sin duda está ahora muy de moda.\nEn esta sección se pueden encontrar ejercicios prácticos de aprendizaje supervisado y no supervisado, utilizando el paquete tidymodels de R. Cada práctica incluye, como es habitual, ejercicios resueltos y ejercicios propuestos para poner a prueba los conocimientos adquiridos.\nEn un futuro no lejano espero poder incluir más prácticas de aprendizaje automático con otros lenguajes como Python o Julia.\nEspero que os sea útil."
+    "objectID": "post/preguntas-periodismo-datos/index.html#cuál-es-el-tamaño-de-la-muestra",
+    "href": "post/preguntas-periodismo-datos/index.html#cuál-es-el-tamaño-de-la-muestra",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Cuál es el tamaño de la muestra?",
+    "text": "¿Cuál es el tamaño de la muestra?\nAunque el tamaño no garantiza la representatividad, sí determina la precisión de las estimaciones. Con muestras pequeñas los resultados varían mucho por puro azar.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nPresentar como hallazgos lo que no son más que fluctuaciones aleatorias, especialmente cuando se comparan grupos o territorios pequeños.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nSe publica un ranking de municipios con mayor tasa de un determinado tipo de cáncer. En los primeros puestos aparecen pueblos pequeños: un municipio de 500 habitantes con 3 casos tiene una tasa de 600 casos por 100 000 habitantes, mientras que la media nacional es de 50. Pero un solo caso más o menos cambia la tasa en 200 puntos. Curiosamente, si se ordenan los municipios por la tasa más baja, también aparecerán en los primeros puestos pueblos pequeños (con 0 casos). Los valores extremos se concentran en las poblaciones pequeñas simplemente porque tienen más variabilidad."
   },
   {
-    "objectID": "docencia/spss/index.html",
-    "href": "docencia/spss/index.html",
-    "title": "SPSS",
-    "section": "",
-    "text": "Bioestadística Aplicada con SPSS\n\n\nLibro que presenta las técnicas de estadística descriptiva e inferencial con SPSS, con ejemplos de Ciencias de la Salud desarrollados paso a paso.\n\n\n\n\n\n\n\n\n\n\nPrácticas de Bioestadística con SPSS\n\n\nPrácticas de Bioestadística con SPSS con ejercicios resueltos.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#cómo-se-han-medido-las-variables",
+    "href": "post/preguntas-periodismo-datos/index.html#cómo-se-han-medido-las-variables",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Cómo se han medido las variables?",
+    "text": "¿Cómo se han medido las variables?\nHay que saber cómo se define exactamente lo que se mide, cómo se ha formulado la pregunta en una encuesta, y si la definición o el método de medición han cambiado a lo largo del tiempo o entre los lugares que se comparan.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nComparar magnitudes que no son comparables, o atribuir a un cambio real lo que no es más que un cambio en la forma de medir.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nEn España hay dos cifras de paro: el paro registrado (personas inscritas como demandantes de empleo en los servicios públicos de empleo) y el paro de la Encuesta de Población Activa (EPA) del INE, que sigue la definición de la OIT. No miden lo mismo y sus cifras difieren en cientos de miles de personas. Comparar un dato de una fuente con otro de la otra no tiene sentido.\nSi un país amplía la definición de lo que se considera “delito de odio”, el número de delitos registrados aumentará aunque no haya cambiado la realidad.\nNo es lo mismo preguntar “¿Está de acuerdo con que se aumente el gasto en sanidad?” que “¿Está de acuerdo con que se suban los impuestos para aumentar el gasto en sanidad?”."
   },
   {
-    "objectID": "docencia/quarto/index.html",
-    "href": "docencia/quarto/index.html",
-    "title": "Quarto",
-    "section": "",
-    "text": "Quarto es un sistema moderno de creación de documentos dinámicos, informes, presentaciones, libros y sitios web a partir de texto plano, especialmente diseñado para la elaboración de documentos científicos y técnicos.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nElaboración de textos científicos\n\n\nElaboración de documentos científicos y técnicos con Quarto.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#faltan-datos-por-qué",
+    "href": "post/preguntas-periodismo-datos/index.html#faltan-datos-por-qué",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Faltan datos? ¿Por qué?",
+    "text": "¿Faltan datos? ¿Por qué?\nConviene saber cuántos datos faltan y, sobre todo, si faltan al azar o por algún motivo relacionado con lo que se estudia.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nSi los datos que faltan son sistemáticamente distintos de los observados, las conclusiones estarán sesgadas.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nUn estudio sobre satisfacción con un tratamiento solo dispone de los datos de los pacientes que completaron el tratamiento. Los que lo abandonaron, probablemente por no notar mejoría o por efectos secundarios, no aparecen, y la satisfacción resultante estará inflada."
   },
   {
-    "objectID": "docencia/latex/index.html",
-    "href": "docencia/latex/index.html",
-    "title": "LaTeX",
-    "section": "",
-    "text": "Manual\n\n\nIntroducción a la composición de textos científicos con LaTeX.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios resueltos para practicar la composición de textos con LaTeX.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#comparado-con-qué",
+    "href": "post/preguntas-periodismo-datos/index.html#comparado-con-qué",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Comparado con qué?",
+    "text": "¿Comparado con qué?\nUn número aislado rara vez dice algo. Hay que preguntarse cuál es la referencia adecuada: la misma cifra en otro momento, en otro lugar, en otro grupo, o en relación con el tamaño de la población.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nSacar conclusiones de cifras absolutas que, puestas en relación con la población o con una referencia adecuada, dicen lo contrario.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\n“Madrid es la provincia con más robos de España”. Es también una de las más pobladas. Para comparar provincias hay que usar tasas (robos por cada 1000 habitantes), no números absolutos.\n“El 64 % de los contagiados estaban vacunados”. Supongamos una población de 1000 personas en la que el 90 % está vacunada, y que la vacuna reduce el riesgo de contagio un 80 % (del 20 % al 4 %). Habrá \\(100 \\cdot 0.2 = 20\\) contagios entre los 100 no vacunados y \\(900\\cdot 0.04 = 36\\) entre los 900 vacunados. Es decir, el \\(36/56 = 64\\) % de los contagiados están vacunados, ¡a pesar de que la vacuna es muy eficaz! Lo relevante es comparar el riesgo de contagio en cada grupo, no la composición de los contagiados."
   },
   {
-    "objectID": "docencia/index.html",
-    "href": "docencia/index.html",
-    "title": "Docencia",
-    "section": "",
-    "text": "Análisis\n\n\nAnálisis Matemático de Variable Real: apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\nAprendizaje Automático\n\n\nPrácticas de Aprendizaje Automático en Julia y R.\n\n\n\n\n\n\n\n\n\n\nCálculo\n\n\nCálculo en una y varias variables: apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\nDerive\n\n\nCálculo con Derive: ejercicios resueltos.\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística\n\n\nApuntes, ejercicios resueltos, prácticas y exámenes de Estadística.\n\n\n\n\n\n\n\n\n\n\n\n\nGeogebra\n\n\nPrácticas de Cálculo con GeoGebra.\n\n\n\n\n\n\n\n\n\n\nGit\n\n\nGestión de versiones con Git.\n\n\n\n\n\n\n\n\n\n\nJulia\n\n\nProgramación con Julia: apuntes y demostraciones.\n\n\n\n\n\n\n\n\n\n\nLaTeX\n\n\nComposición de textos matemáticos con LaTeX: apuntes y ejercicios.\n\n\n\n\n\n\n\n\n\n\n\n\nPython\n\n\nProgramación en Python: Apuntes, ejercicios y exámenes.\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\n\nElaboración de documentos científicos con Quarto.\n\n\n\n\n\n\n\n\n\n\nR\n\n\nAnálisis de datos con R: apuntes y ejercicios.\n\n\n\n\n\n\n\n\n\n\nSPSS\n\n\nBioestadística aplicada con SPSS.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#se-habla-de-riesgo-relativo-o-absoluto",
+    "href": "post/preguntas-periodismo-datos/index.html#se-habla-de-riesgo-relativo-o-absoluto",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Se habla de riesgo relativo o absoluto?",
+    "text": "¿Se habla de riesgo relativo o absoluto?\nLos cambios en porcentaje (relativos) pueden parecer espectaculares cuando las cifras de partida son muy pequeñas.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nExagerar (o minimizar) la importancia de un efecto, generando alarmas o expectativas injustificadas.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\n“Comer embutido a diario aumenta un 20 % el riesgo de cáncer colorrectal”. Si el riesgo de partida a lo largo de la vida es de 5 de cada 100 personas, un aumento del 20 % lo eleva a 6 de cada 100. El aumento absoluto es de 1 punto porcentual. Ambos datos son correctos, pero el titular transmite una impresión muy distinta según cuál se elija. Lo recomendable es dar siempre el riesgo absoluto."
   },
   {
-    "objectID": "docencia/geogebra/index.html",
-    "href": "docencia/geogebra/index.html",
-    "title": "Geogebra",
-    "section": "",
-    "text": "Prácticas\n\n\nPrácticas de Cálculo con Geogebra.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#qué-medida-resumen-se-utiliza-es-la-adecuada",
+    "href": "post/preguntas-periodismo-datos/index.html#qué-medida-resumen-se-utiliza-es-la-adecuada",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Qué medida resumen se utiliza? ¿Es la adecuada?",
+    "text": "¿Qué medida resumen se utiliza? ¿Es la adecuada?\nLa media, la mediana y la moda resumen los datos de manera diferente. Cuando la distribución es asimétrica o hay valores atípicos, la media puede no representar al “ciudadano típico”. Además, cualquier medida de centralización debería acompañarse de una medida de dispersión.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nDescribir una situación que no corresponde a la de la mayoría de la población.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nEn una empresa 9 empleados cobran 1500 € al mes y el director 30 000 €. El salario medio es \\((9\\cdot 1500 + 30 000)/10 = 4350\\) €, pero 9 de cada 10 empleados cobran casi tres veces menos. La mediana (1500 €) describe mucho mejor la situación típica. Algo parecido ocurre con los salarios, la renta o el patrimonio de un país: la media siempre es mayor que la mediana."
   },
   {
-    "objectID": "docencia/epidemiologia/index.html",
-    "href": "docencia/epidemiologia/index.html",
-    "title": "Epidemiología",
-    "section": "",
-    "text": "Epidemiología\n\n\nManual de Estadística para Epidemiología\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#cuánta-incertidumbre-tienen-las-cifras",
+    "href": "post/preguntas-periodismo-datos/index.html#cuánta-incertidumbre-tienen-las-cifras",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Cuánta incertidumbre tienen las cifras?",
+    "text": "¿Cuánta incertidumbre tienen las cifras?\nCualquier cifra obtenida a partir de una muestra es una estimación y tiene un margen de error. Hay que buscar el intervalo de confianza o el margen de error, y tenerlo en cuenta antes de afirmar que algo ha subido, ha bajado o que un grupo supera a otro.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nPresentar como cambios o diferencias reales lo que está dentro del margen de error.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nUna encuesta electoral con 1000 entrevistas da un 24 % al partido A y un 22 % al partido B. El margen de error para una proporción en torno al 50 % con un 95 % de confianza es aproximadamente \\(1.96\\sqrt{0.5\\cdot 0.5/1000}\\approx 0.031\\), es decir, \\(\\pm 3.1\\) puntos. La diferencia de 2 puntos está dentro del margen de error (que, además, para la diferencia entre dos partidos es todavía mayor). Titular “A supera a B” sería incorrecto; lo correcto es hablar de empate técnico.\nDe igual modo, si el mes pasado el partido A tenía un 23 % y ahora un 24 %, no se puede decir que “A sube”."
   },
   {
-    "objectID": "docencia/calculo/index.html",
-    "href": "docencia/calculo/index.html",
-    "title": "Cálculo",
-    "section": "",
-    "text": "Manual\n\n\nAprende a aplicar el Cálculo sin sufrir.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Cálculo de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\nFórmulas\n\n\nHoja de fórmulas, derivadas, integrales y trigonometría.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#la-diferencia-es-estadísticamente-significativa-y-es-relevante",
+    "href": "post/preguntas-periodismo-datos/index.html#la-diferencia-es-estadísticamente-significativa-y-es-relevante",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿La diferencia es estadísticamente significativa? ¿Y es relevante?",
+    "text": "¿La diferencia es estadísticamente significativa? ¿Y es relevante?\nUn resultado estadísticamente significativo (p-valor pequeño) indica que es poco probable que la diferencia observada se deba solo al azar, pero no dice nada de lo grande o importante que es. Con muestras muy grandes, diferencias minúsculas resultan significativas; con muestras pequeñas, diferencias importantes pueden no serlo. Por eso hay que mirar siempre el tamaño del efecto.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nConfundir “significativo” con “importante”, o interpretar un resultado no significativo como prueba de que no hay efecto (ausencia de evidencia no es evidencia de ausencia).\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nUn estudio con 200 000 niños encuentra que los que desayunan cereales tienen un cociente intelectual medio 0,5 puntos mayor, con un p-valor de 0,001. La diferencia es estadísticamente significativa, pero medio punto de CI es irrelevante en la práctica.\nUn ensayo con 20 pacientes no encuentra diferencias significativas entre un fármaco y un placebo. Con tan pocos pacientes el estudio tenía muy poca potencia para detectar un efecto, así que no se puede concluir que el fármaco no funcione."
   },
   {
-    "objectID": "docencia/analisis/index.html",
-    "href": "docencia/analisis/index.html",
-    "title": "Análisis",
-    "section": "",
-    "text": "Manual\n\n\nIntroducción al Análisis Matemático de variable real con ejemplos y aplicaciones.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nProblemas resueltos de Análisis Matemático de variable real.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nPrácticas de Análisis Matemático de Variable Real con ejercicios resueltos en Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes resueltos de Análisis Matemático de variable Real del grado de Ingeniería Matemática.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#se-puede-afirmar-causalidad-o-solo-asociación",
+    "href": "post/preguntas-periodismo-datos/index.html#se-puede-afirmar-causalidad-o-solo-asociación",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Se puede afirmar causalidad o solo asociación?",
+    "text": "¿Se puede afirmar causalidad o solo asociación?\nEsta es probablemente la pregunta más importante. Que dos variables estén relacionadas (correlación) no implica que una sea causa de la otra. La relación puede deberse a:\n\nUna variable de confusión que influye en ambas.\nCausalidad inversa: es el efecto el que provoca la supuesta causa.\nEl azar, sobre todo si se han explorado muchas variables.\n\nPara afirmar causalidad, lo ideal es un experimento aleatorizado (por ejemplo, un ensayo clínico), en el que el investigador asigna al azar quién recibe el tratamiento. En los estudios observacionales (encuestas, registros, datos administrativos) solo se observa lo que ocurre, y las conclusiones causales requieren mucha más cautela. Hay que fijarse en el lenguaje: “se asocia con” o “está relacionado con” no es lo mismo que “provoca”, “reduce” o “aumenta”.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nAfirmar una relación causal que no existe, lo que puede llevar a recomendaciones o políticas equivocadas: si la causa real es otra, actuar sobre la supuesta causa no tendrá ningún efecto, o lo que es peor, podría tener un efecto adverso.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nConfusión: los días en que se venden más helados hay más ahogamientos. Los helados no provocan ahogamientos: ambos aumentan con el calor.\nConfusión: “Los bebedores de café tienen más infartos”. Hace décadas, los bebedores de café fumaban más que el resto; el tabaco era el verdadero factor de riesgo.\nCausalidad inversa: “Las personas que van más al médico tienen peor salud”. No es que ir al médico empeore la salud, sino que las personas enfermas van más al médico.\nCausalidad inversa: “Los municipios con más policías tienen más delitos”. Probablemente se destinan más policías a donde hay más delitos."
   },
   {
-    "objectID": "contacto.html",
-    "href": "contacto.html",
-    "title": "Contacto",
-    "section": "",
-    "text": "📧 asalber@ceu.es\n🏢 Despacho 218, Edificio C — Universidad CEU San Pablo, Urbanización Montepríncipe s/n, Madrid\n🕐 Tutorías: lunes y miércoles de 12:30 a 13:30\n\n\n\nVer mapa más grande"
+    "objectID": "post/preguntas-periodismo-datos/index.html#los-datos-agregados-cuentan-la-misma-historia-que-los-desagregados",
+    "href": "post/preguntas-periodismo-datos/index.html#los-datos-agregados-cuentan-la-misma-historia-que-los-desagregados",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Los datos agregados cuentan la misma historia que los desagregados?",
+    "text": "¿Los datos agregados cuentan la misma historia que los desagregados?\nAl agrupar datos de grupos distintos puede aparecer una relación que no se da en ninguno de los grupos, o incluso la contraria (paradoja de Simpson). Por otro lado, una relación observada entre grupos (países, regiones, municipios) no tiene por qué darse entre los individuos (falacia ecológica).\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nLlegar a la conclusión opuesta a la real, o atribuir a las personas características que solo se observan en los grupos.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nParadoja de Simpson: el hospital A tiene una mortalidad del 18,1 % y el hospital B del 4,3 %. Parece que B es mucho mejor. Pero si se separan los pacientes según la gravedad:\n\n\n\n\nHospital A\nHospital B\n\n\n\n\nCasos leves\n1 de 100 (1 %)\n18 de 900 (2 %)\n\n\nCasos graves\n180 de 900 (20 %)\n25 de 100 (25 %)\n\n\nTotal\n181 de 1000 (18,1 %)\n43 de 1000 (4,3 %)\n\n\n\nEl hospital A tiene menor mortalidad tanto en casos leves como en graves. Su mortalidad global es mayor solo porque atiende muchos más casos graves.\nFalacia ecológica: en las regiones con mayor renta media se vota más a un determinado partido. Eso no implica que las personas con mayor renta voten más a ese partido; podrían ser otros votantes de esas regiones."
   },
   {
-    "objectID": "docencia/aprendizaje-automatico/index.html",
-    "href": "docencia/aprendizaje-automatico/index.html",
-    "title": "Aprendizaje Automático",
-    "section": "",
-    "text": "Prácticas con Julia\n\n\nPrácticas de Aprendizaje Automático con ejercicios resueltos en Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas con R\n\n\nPrácticas de Aprendizaje Automático con ejercicios resueltos en R.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#cuántas-comparaciones-se-han-hecho",
+    "href": "post/preguntas-periodismo-datos/index.html#cuántas-comparaciones-se-han-hecho",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Cuántas comparaciones se han hecho?",
+    "text": "¿Cuántas comparaciones se han hecho?\nSi se analizan muchas variables o muchos subgrupos, es casi seguro que alguno dará un resultado “significativo” por puro azar (falso positivo). También hay que desconfiar cuando se destacan solo los resultados llamativos y se ocultan los demás.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nPublicar como descubrimiento lo que no es más que un falso positivo, que no se reproducirá en otros estudios.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nUn estudio analiza la relación entre 20 alimentos y la incidencia de una enfermedad con un nivel de significación del 5 %. Aunque ningún alimento tenga efecto real, la probabilidad de que al menos uno salga significativo es \\(1-0.95^{20}\\approx 0.64\\). Si el titular es “El brócoli reduce el riesgo de la enfermedad X” y no se menciona que se probaron otros 19 alimentos, el lector no puede valorar el resultado."
   },
   {
-    "objectID": "docencia/derive/index.html",
-    "href": "docencia/derive/index.html",
-    "title": "Derive",
-    "section": "",
-    "text": "Repositorio de ejercicios (Cálculo con Derive)\n\nColección de ejercicios de Cálculo resueltos utilizando el software Derive."
+    "objectID": "post/preguntas-periodismo-datos/index.html#puede-deberse-a-la-regresión-a-la-media",
+    "href": "post/preguntas-periodismo-datos/index.html#puede-deberse-a-la-regresión-a-la-media",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Puede deberse a la regresión a la media?",
+    "text": "¿Puede deberse a la regresión a la media?\nCuando se seleccionan casos por tener valores extremos, lo normal es que en la siguiente medición se acerquen a la media, sin que haya intervenido nada. Muchas intervenciones parecen funcionar por este motivo.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nAtribuir a una medida o intervención una mejora que se habría producido de todos modos.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nTráfico instala radares en los 50 tramos de carretera que tuvieron más accidentes el año pasado. Al año siguiente los accidentes en esos tramos bajan un 30 %. Parte de esa bajada se habría producido sin radares: esos tramos se eligieron precisamente por haber tenido un año excepcionalmente malo, en parte por azar. Para saber el efecto real de los radares habría que compararlos con tramos similares sin radar."
   },
   {
-    "objectID": "docencia/derive/index.html#materiales",
-    "href": "docencia/derive/index.html#materiales",
-    "title": "Derive",
-    "section": "",
-    "text": "Repositorio de ejercicios (Cálculo con Derive)\n\nColección de ejercicios de Cálculo resueltos utilizando el software Derive."
+    "objectID": "post/preguntas-periodismo-datos/index.html#se-pueden-generalizar-las-conclusiones",
+    "href": "post/preguntas-periodismo-datos/index.html#se-pueden-generalizar-las-conclusiones",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿Se pueden generalizar las conclusiones?",
+    "text": "¿Se pueden generalizar las conclusiones?\nLos resultados de un estudio son válidos para la población y el rango de valores estudiados. Extenderlos a otras poblaciones (de ratones a personas, de un país a otro, de jóvenes a mayores) o fuera del rango observado (extrapolar una tendencia hacia el futuro) es arriesgado.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nAplicar conclusiones a situaciones en las que no son válidas.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nUn estudio muestra que una sustancia reduce tumores en ratones. Eso no permite titular “Descubren una sustancia que cura el cáncer”.\nEl récord mundial de los 100 metros ha bajado de forma casi lineal durante el último siglo. Si se extrapola la tendencia, algún día se correrían en 0 segundos."
   },
   {
-    "objectID": "docencia/estadistica/index.html",
-    "href": "docencia/estadistica/index.html",
-    "title": "Estadística",
-    "section": "",
-    "text": "Manual\n\n\nLa Estadística al alcance de todos, orientado a la Bioestadística.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nProblemas de Bioestadística con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nPrácticas de Estadística con R.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Bioestadística con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nEstadística Bayesiana\n\n\nManual de Estadística Bayesiana con R y Stan.\n\n\n\n\n\n\n\n\n\n\n\n\nTipos de estudios estadísticos\n\n\nTipos de estudios estadísticos más habituales. Diseño, análisis e implementación con R.\n\n\n\n\n\n\n\n\n\n\nFórmulas\n\n\nHoja de fórmulas de Estadística y Probabilidad y tablas estadísticas.\n\n\n\n\n\nNo hay resultados"
+    "objectID": "post/preguntas-periodismo-datos/index.html#el-gráfico-representa-fielmente-los-datos",
+    "href": "post/preguntas-periodismo-datos/index.html#el-gráfico-representa-fielmente-los-datos",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿El gráfico representa fielmente los datos?",
+    "text": "¿El gráfico representa fielmente los datos?\nUn gráfico puede ser técnicamente correcto y aun así inducir a error. Hay que revisar los ejes, las escalas, el periodo elegido y el tipo de gráfico.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nQue el lector perciba diferencias o tendencias muy distintas de las reales.\n\n\n\n\n\n\n\n\nNotaEjemplos\n\n\n\n\nEje vertical truncado: un gráfico de barras en el que el eje empieza en 40 % hace que una diferencia entre un 42 % y un 45 % parezca que una barra es el triple que la otra.\nElección del periodo: mostrar la evolución del paro desde el mes en que fue más alto hace que cualquier evolución parezca una mejora.\nÁreas y volúmenes: si se representa una cantidad que se duplica con un icono al que se le duplica la altura y la anchura, su área se multiplica por cuatro."
   },
   {
-    "objectID": "docencia/git/index.html",
-    "href": "docencia/git/index.html",
-    "title": "Git",
-    "section": "",
-    "text": "Manual\n\n\nManual de control de versiones con Git.\n\n\n\n\n\n\n\n\n\n\n\n\nPrácticas\n\n\nEjercicios prácticos ressueltos de control de versiones con Git.\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "docencia/julia/index.html",
-    "href": "docencia/julia/index.html",
-    "title": "Julia",
-    "section": "",
-    "text": "Manual\n\n\nIntroducción a la programación con Julia.\n\n\n\n\n\n\n\n\n\n\n\n\nDemos\n\n\nDemostraciones de cálculo científico con Julia.\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "docencia/python/index.html",
-    "href": "docencia/python/index.html",
-    "title": "Python",
-    "section": "",
-    "text": "Manual\n\n\nIntroducción a la programación con Python con ejemplos.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios de programación con Python con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nExámenes\n\n\nExámenes de Programación con Python de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nTrabajos\n\n\nTrabajos de Programación con Python de los últimos cursos con soluciones.\n\n\n\n\n\n\n\n\n\n\n\n\nTerminal\n\n\nManejo de la terminal en sistemas Windows, Mac y Linux.\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "docencia/r/index.html",
-    "href": "docencia/r/index.html",
-    "title": "R",
-    "section": "",
-    "text": "Manual\n\n\nIntroducción a la programación con R para el análisis de datos.\n\n\n\n\n\n\n\n\n\n\n\n\nEjercicios\n\n\nEjercicios resueltos de análisis de datos con R.\n\n\n\n\n\n\n\n\n\n\nEjercicios con rkTeaching\n\n\nEjercicios de Bioestadística con R y el paquete rkTeaching.\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "post/chuletas/index.html",
-    "href": "post/chuletas/index.html",
-    "title": "Hojas de fórmulas de Estadística y Cálculo",
-    "section": "",
-    "text": "A partir de ahora están disponibles varias hojas de fórmulas de cálculo y Estadística.\nEstas hojas contienen un resumen con las principales fórmulas utilizadas en Cálculo y Estadística.\nLas hojas de cálculo pueden descargarse desde los siguientes enlaces:\n\nHoja de fórmulas de Cálculo\nHoja de fórmulas de Estadística\n\nEstaría muy agradecido si me informáis de cualquier error que detectéis en estas hojas."
-  },
-  {
-    "objectID": "post/epidemiologia-pandemias/index.html",
-    "href": "post/epidemiologia-pandemias/index.html",
-    "title": "Epidemiología para tiempos de pandemia",
-    "section": "",
-    "text": "Debido a la epidemia provocada por el coronavirus, la Epidemiología se ha convertido en una de las ramas de la medicina que más interés despiertan.\nEn estos tiempos de pandemia un montón de términos técnicos de la Epidemiología se han convertido en lugares comunes gracias a los medios de comunicación. Sin embargo, muchos de estos términos se utilizan de manera errónea, incluso por los propios medios de comunicación, y generan confusión para la población no experta.\nPor ello, y con motivo de la Semana de la Ciencia y la Innovación de Madrid 2021, he preparado un tutorial para explicar al público en general los principales conceptos epidemiológicos usados en el control de enfermedades como la COVID e ilustrar su uso con ejemplos de aplicación.\nPodéis acceder a él en el siguiente enlace: Tutorial de Epidemiología"
-  },
-  {
-    "objectID": "post/index.html",
-    "href": "post/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Ordenar por\n      Por defecto\n      \n        Título\n      \n      \n        Fecha - Más antiguo\n      \n      \n        Fecha - Más reciente\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\n¡Nueva web!\n\n\n\nNoticias\n\nQuarto\n\n\n\nEstreno web hecha con Quarto para compartir mis materiales docentes y publicaciones.\n\n\n\n\n\n13 jul 2026\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nPrácticas de Aprendizaje Automático con R\n\n\n\nAprendizaje Automático\n\nR\n\n\n\nNueva colección de prácticas de Aprendizaje Automático con R, orientadas a Ciencias de la Salud.\n\n\n\n\n\n1 jun 2025\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nDocumentos científicos con Quarto\n\n\n\nQuarto\n\nManual\n\n\n\nPor qué he dejado LaTeX por Quarto para escribir documentos científicos y técnicos.\n\n\n\n\n\n13 mar 2024\n\n2 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de Julia\n\n\n\nJulia\n\nManual\n\n\n\nIntroducción a Julia, un lenguaje tan sencillo como Python o R pero con la velocidad de C.\n\n\n\n\n\n28 jul 2023\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nCálculo numérico y simbólico con Julia\n\n\n\nJulia\n\nMatemáticas\n\n\n\nPresentación sobre el uso de Julia para cálculo simbólico y numérico en un seminario de innovación docente.\n\n\n\n\n\n28 jul 2023\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de LaTeX\n\n\n\nLaTeX\n\nManual\n\n\n\nIntroducción breve a LaTeX para quienes se inician en la composición de documentos científicos.\n\n\n\n\n\n14 sept 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nTipos de estudios estadísticos\n\n\n\nEstadística\n\nR\n\n\n\nGuía de los principales tipos de estudios estadísticos, con ejemplos prácticos en R.\n\n\n\n\n\n11 mar 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nHojas de fórmulas de Estadística y Cálculo\n\n\n\nEstadística\n\nCálculo\n\n\n\nDos chuletas de referencia rápida con las principales fórmulas de Cálculo y Estadística.\n\n\n\n\n\n23 ene 2022\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nEpidemiología para tiempos de pandemia\n\n\n\nEstadística\n\nEpidemiología\n\n\n\nConceptos básicos de Epidemiología para entender mejor la información sobre enfermedades como la COVID-19.\n\n\n\n\n\n9 nov 2021\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nCurso de Git\n\n\n\nGit\n\nManual\n\n\n\nIntroducción al sistema de control de versiones más usado del mundo.\n\n\n\n\n\n27 sept 2020\n\n1 minutos\n\n\n\n\n\n\n\n\n\n\n\nManual de supervivencia para grados\n\n\n\nDocencia\n\n\n\nConsejos prácticos para aprovechar al máximo tus estudios de grado, especialmente en primer curso.\n\n\n\n\n\n15 sept 2020\n\n13 minutos\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "post/manual-latex/index.html",
-    "href": "post/manual-latex/index.html",
-    "title": "Manual de LaTeX",
-    "section": "",
-    "text": "\\(\\LaTeX\\) es un sistema de composición de documentos bien conocido por los matemáticos ya que facilita la escritura de fórmulas y ecuaciones y, en general, todo el proceso de creación de un documento científico o técnico.\nLo conocí cuando estudiaba la carrera de Matemáticas y quedé maravillado por su lógica y la belleza de los documentos finales. Desde entonces ha sido mi procesador de textos y nunca me ha fallado.\nLa curva de aprendizaje de \\(\\LaTeX\\) es larga y requiere bastante tiempo dominarlo, pero el tiempo invertido sin duda merece la pena. No me imagino la de horas y días que habría perdido escribiendo mi tesis doctoral en Word, tratando de colocar todo en su lugar…\nDurante mucho tiempo he querido escribir un manual para facilitar ese aprendizaje y facilitarle a los principiantes los conocimientos básicos para empezar a componer sus propios documentos, pero hasta finales de este curso no he tenido tiempo para ponerme con ello. Por fin, he podido escribir este breve y modesto manual que espero os ayude a descubrir y a enamoraros del maravilloso mundo de \\(\\LaTeX\\).\nPodéis acceder al manual en el siguiente enlace: https://aprendeconalf.es/latex-manual/"
-  },
-  {
-    "objectID": "post/nueva-web/index.html",
-    "href": "post/nueva-web/index.html",
-    "title": "¡Nueva web!",
-    "section": "",
-    "text": "Me alegra anunciar el estreno de esta web, construida con Quarto, donde iré publicando mis materiales docentes, apuntes, ejercicios y artículos de investigación.\nHe intentado mantener la misma estructura de la web anterior, pero con un diseño más moderno y limpio, y con un mejor soporte para dispositivos móviles.\nSi detectas cualquier error o fallo en la web, por favor, avísame para poder corregirlo."
+    "objectID": "post/preguntas-periodismo-datos/index.html#el-titular-dice-lo-mismo-que-los-datos",
+    "href": "post/preguntas-periodismo-datos/index.html#el-titular-dice-lo-mismo-que-los-datos",
+    "title": "Preguntas clave para el periodismo de datos",
+    "section": "¿El titular dice lo mismo que los datos?",
+    "text": "¿El titular dice lo mismo que los datos?\nFinalmente, hay que comprobar que el titular y el texto no van más allá de lo que permiten afirmar los datos: que no conviertan una asociación en una causa, una estimación en una certeza, o un resultado en una muestra particular en una verdad general.\n\n\n\n\n\n\nAdvertenciaRiesgo\n\n\n\nAunque el análisis sea correcto, el lector se quedará con el mensaje del titular.\n\n\n\n\n\n\n\n\nNotaEjemplo\n\n\n\nEstudio: “En una muestra de 300 adultos, quienes dormían menos de 6 horas presentaban con más frecuencia sobrepeso”. Titular: “Dormir poco engorda”. El titular convierte una asociación observada en una pequeña muestra en una relación causal general."
   },
   {
     "objectID": "post/quarto-documentos-cientificos/index.html",

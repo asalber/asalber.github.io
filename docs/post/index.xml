@@ -10,7 +10,712 @@
 <atom:link href="https://aprendeconalf.es/post/index.xml" rel="self" type="application/rss+xml"/>
 <description>Recursos Educativos Libres: Matemáticas, Estadística, Programación, Ciencia de Datos e IA</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Sun, 12 Jul 2026 22:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 13 Oct 2026 22:00:00 GMT</lastBuildDate>
+<item>
+  <title>Preguntas clave para el periodismo de datos</title>
+  <link>https://aprendeconalf.es/post/preguntas-periodismo-datos/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://aprendeconalf.es/post/preguntas-periodismo-datos/featured.jpg" class="post-featured-image img-fluid" alt="¡Preguntas clave para el periodismo de datos!"></p>
+<p>Cuando un periodista lee un estudio, un informe o una nota de prensa con cifras, o cuando escribe un artículo basado en datos, debería plantearse una serie de preguntas antes de dar por buena una conclusión. Desde el punto de vista estadístico, la mayoría de los errores que se cometen al informar con datos no se deben a fallos de cálculo, sino a no haberse hecho alguna de estas preguntas.</p>
+<p>Este documento recoge las preguntas más importantes, agrupadas en cuatro bloques:</p>
+<ol type="1">
+<li><strong>Los datos</strong>: de dónde vienen, a quién representan y cómo se han medido.</li>
+<li><strong>Los números</strong>: qué se compara, cómo se resume y cuánta incertidumbre hay.</li>
+<li><strong>Las conclusiones</strong>: qué se puede afirmar y qué no.</li>
+<li><strong>La presentación</strong>: cómo se comunican los resultados.</li>
+</ol>
+<p>Para cada pregunta se explica el riesgo de no responderla y se da un ejemplo sencillo.</p>
+<section id="los-datos" class="level1">
+<h1>Los datos</h1>
+<section id="de-dónde-proceden-los-datos-y-quién-los-ha-producido" class="level2">
+<h2 class="anchored" data-anchor-id="de-dónde-proceden-los-datos-y-quién-los-ha-producido">¿De dónde proceden los datos y quién los ha producido?</h2>
+<p>Lo primero es identificar la fuente: un organismo oficial de estadística, un centro de investigación, una empresa, un partido político, un lobby… También conviene saber si los datos se recogieron con ese propósito o se están reutilizando para otro distinto, y si es posible acceder a ellos (datos abiertos) y a la metodología del estudio (transparencia y reproducibilidad).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Dar credibilidad a cifras producidas por quien tiene interés en un resultado concreto, o que no se pueden verificar porque no se publican los datos ni la metodología.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Una empresa de bebidas energéticas publica un estudio según el cual “el 85 % de los estudiantes rinde mejor tras consumir cafeína”. Antes de publicarlo habría que saber quién financió el estudio, cómo se midió el rendimiento, con cuántos estudiantes y si hubo grupo de comparación.</p>
+</div>
+</div>
+</section>
+<section id="cuál-es-la-población-de-interés-y-a-quién-representa-la-muestra" class="level2">
+<h2 class="anchored" data-anchor-id="cuál-es-la-población-de-interés-y-a-quién-representa-la-muestra">¿Cuál es la población de interés y a quién representa la muestra?</h2>
+<p>Casi nunca se dispone de datos de toda la población, sino de una muestra. La pregunta clave es si la muestra se eligió de manera que represente a la población objeto de estudio. Una muestra es representativa cuando se ha obtenido mediante un procedimiento aleatorio (o un muestreo diseñado para ello), no cuando simplemente es grande.</p>
+<p>Los principales sesgos de selección son:</p>
+<ul>
+<li><strong>Autoselección</strong>: participan solo quienes quieren (encuestas en redes sociales, votaciones en webs).</li>
+<li><strong>Cobertura</strong>: parte de la población no puede ser seleccionada (encuestas a pie de calle, encuestas solo por teléfono fijo o solo por internet).</li>
+<li><strong>No respuesta</strong>: quienes no responden son sistemáticamente distintos de quienes sí lo hacen.</li>
+<li><strong>Supervivencia</strong>: solo se observan los casos que han “sobrevivido” a algún filtro.</li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Las conclusiones <strong>no son representativas</strong> de la población. Y este error no se corrige aumentando el tamaño de la muestra: una muestra sesgada muy grande sigue estando sesgada.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>En las elecciones de EEUU de 1936, la revista <em>Literary Digest</em> encuestó a unos 2,4 millones de personas, seleccionadas a partir de listines telefónicos y registros de automóviles, y predijo una amplia victoria de Landon. Ganó Roosevelt por goleada. En aquella época tener teléfono o coche era propio de las clases acomodadas. George Gallup, con una muestra mucho más pequeña pero mejor seleccionada, acertó.</li>
+<li>Un periódico publica en su web una encuesta: “¿Está a favor de la nueva ley?” y el 78 % responde que no. Solo han respondido los lectores de ese periódico que, además, han querido participar, normalmente los más movilizados en contra.</li>
+<li>“Los edificios antiguos se construían mejor: siguen en pie después de 300 años”. Solo vemos los que han sobrevivido; los mal construidos se derrumbaron hace tiempo (sesgo de supervivencia).</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="cuál-es-el-tamaño-de-la-muestra" class="level2">
+<h2 class="anchored" data-anchor-id="cuál-es-el-tamaño-de-la-muestra">¿Cuál es el tamaño de la muestra?</h2>
+<p>Aunque el tamaño no garantiza la representatividad, sí determina la precisión de las estimaciones. Con muestras pequeñas los resultados varían mucho por puro azar.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Presentar como hallazgos lo que no son más que fluctuaciones aleatorias, especialmente cuando se comparan grupos o territorios pequeños.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Se publica un ranking de municipios con mayor tasa de un determinado tipo de cáncer. En los primeros puestos aparecen pueblos pequeños: un municipio de 500 habitantes con 3 casos tiene una tasa de 600 casos por 100 000 habitantes, mientras que la media nacional es de 50. Pero un solo caso más o menos cambia la tasa en 200 puntos. Curiosamente, si se ordenan los municipios por la tasa más baja, también aparecerán en los primeros puestos pueblos pequeños (con 0 casos). Los valores extremos se concentran en las poblaciones pequeñas simplemente porque tienen más variabilidad.</p>
+</div>
+</div>
+</section>
+<section id="cómo-se-han-medido-las-variables" class="level2">
+<h2 class="anchored" data-anchor-id="cómo-se-han-medido-las-variables">¿Cómo se han medido las variables?</h2>
+<p>Hay que saber cómo se define exactamente lo que se mide, cómo se ha formulado la pregunta en una encuesta, y si la definición o el método de medición han cambiado a lo largo del tiempo o entre los lugares que se comparan.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Comparar magnitudes que no son comparables, o atribuir a un cambio real lo que no es más que un cambio en la forma de medir.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>En España hay dos cifras de paro: el paro registrado (personas inscritas como demandantes de empleo en los servicios públicos de empleo) y el paro de la Encuesta de Población Activa (EPA) del INE, que sigue la definición de la OIT. No miden lo mismo y sus cifras difieren en cientos de miles de personas. Comparar un dato de una fuente con otro de la otra no tiene sentido.</li>
+<li>Si un país amplía la definición de lo que se considera “delito de odio”, el número de delitos registrados aumentará aunque no haya cambiado la realidad.</li>
+<li>No es lo mismo preguntar “¿Está de acuerdo con que se aumente el gasto en sanidad?” que “¿Está de acuerdo con que se suban los impuestos para aumentar el gasto en sanidad?”.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="faltan-datos-por-qué" class="level2">
+<h2 class="anchored" data-anchor-id="faltan-datos-por-qué">¿Faltan datos? ¿Por qué?</h2>
+<p>Conviene saber cuántos datos faltan y, sobre todo, si faltan al azar o por algún motivo relacionado con lo que se estudia.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Si los datos que faltan son sistemáticamente distintos de los observados, las conclusiones estarán sesgadas.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Un estudio sobre satisfacción con un tratamiento solo dispone de los datos de los pacientes que completaron el tratamiento. Los que lo abandonaron, probablemente por no notar mejoría o por efectos secundarios, no aparecen, y la satisfacción resultante estará inflada.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="los-números" class="level1">
+<h1>Los números</h1>
+<section id="comparado-con-qué" class="level2">
+<h2 class="anchored" data-anchor-id="comparado-con-qué">¿Comparado con qué?</h2>
+<p>Un número aislado rara vez dice algo. Hay que preguntarse cuál es la referencia adecuada: la misma cifra en otro momento, en otro lugar, en otro grupo, o en relación con el tamaño de la población.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sacar conclusiones de cifras absolutas que, puestas en relación con la población o con una referencia adecuada, dicen lo contrario.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>“Madrid es la provincia con más robos de España”. Es también una de las más pobladas. Para comparar provincias hay que usar tasas (robos por cada 1000 habitantes), no números absolutos.</li>
+<li>“El 64 % de los contagiados estaban vacunados”. Supongamos una población de 1000 personas en la que el 90 % está vacunada, y que la vacuna reduce el riesgo de contagio un 80 % (del 20 % al 4 %). Habrá <img src="https://latex.codecogs.com/png.latex?100%20%5Ccdot%200.2%20=%2020"> contagios entre los 100 no vacunados y <img src="https://latex.codecogs.com/png.latex?900%5Ccdot%200.04%20=%2036"> entre los 900 vacunados. Es decir, el <img src="https://latex.codecogs.com/png.latex?36/56%20=%2064"> % de los contagiados están vacunados, ¡a pesar de que la vacuna es muy eficaz! Lo relevante es comparar el riesgo de contagio en cada grupo, no la composición de los contagiados.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="se-habla-de-riesgo-relativo-o-absoluto" class="level2">
+<h2 class="anchored" data-anchor-id="se-habla-de-riesgo-relativo-o-absoluto">¿Se habla de riesgo relativo o absoluto?</h2>
+<p>Los cambios en porcentaje (relativos) pueden parecer espectaculares cuando las cifras de partida son muy pequeñas.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Exagerar (o minimizar) la importancia de un efecto, generando alarmas o expectativas injustificadas.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>“Comer embutido a diario aumenta un 20 % el riesgo de cáncer colorrectal”. Si el riesgo de partida a lo largo de la vida es de 5 de cada 100 personas, un aumento del 20 % lo eleva a 6 de cada 100. El aumento absoluto es de 1 punto porcentual. Ambos datos son correctos, pero el titular transmite una impresión muy distinta según cuál se elija. Lo recomendable es dar siempre el riesgo absoluto.</p>
+</div>
+</div>
+</section>
+<section id="qué-medida-resumen-se-utiliza-es-la-adecuada" class="level2">
+<h2 class="anchored" data-anchor-id="qué-medida-resumen-se-utiliza-es-la-adecuada">¿Qué medida resumen se utiliza? ¿Es la adecuada?</h2>
+<p>La media, la mediana y la moda resumen los datos de manera diferente. Cuando la distribución es asimétrica o hay valores atípicos, la media puede no representar al “ciudadano típico”. Además, cualquier medida de centralización debería acompañarse de una medida de dispersión.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Describir una situación que no corresponde a la de la mayoría de la población.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>En una empresa 9 empleados cobran 1500 € al mes y el director 30 000 €. El salario medio es <img src="https://latex.codecogs.com/png.latex?(9%5Ccdot%201500%20+%2030%20000)/10%20=%204350"> €, pero 9 de cada 10 empleados cobran casi tres veces menos. La mediana (1500 €) describe mucho mejor la situación típica. Algo parecido ocurre con los salarios, la renta o el patrimonio de un país: la media siempre es mayor que la mediana.</p>
+</div>
+</div>
+</section>
+<section id="cuánta-incertidumbre-tienen-las-cifras" class="level2">
+<h2 class="anchored" data-anchor-id="cuánta-incertidumbre-tienen-las-cifras">¿Cuánta incertidumbre tienen las cifras?</h2>
+<p>Cualquier cifra obtenida a partir de una muestra es una estimación y tiene un margen de error. Hay que buscar el intervalo de confianza o el margen de error, y tenerlo en cuenta antes de afirmar que algo ha subido, ha bajado o que un grupo supera a otro.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Presentar como cambios o diferencias reales lo que está dentro del margen de error.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Una encuesta electoral con 1000 entrevistas da un 24 % al partido A y un 22 % al partido B. El margen de error para una proporción en torno al 50 % con un 95 % de confianza es aproximadamente <img src="https://latex.codecogs.com/png.latex?1.96%5Csqrt%7B0.5%5Ccdot%200.5/1000%7D%5Capprox%200.031">, es decir, <img src="https://latex.codecogs.com/png.latex?%5Cpm%203.1"> puntos. La diferencia de 2 puntos está dentro del margen de error (que, además, para la diferencia entre dos partidos es todavía mayor). Titular “A supera a B” sería incorrecto; lo correcto es hablar de empate técnico.</p>
+<p>De igual modo, si el mes pasado el partido A tenía un 23 % y ahora un 24 %, no se puede decir que “A sube”.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="las-conclusiones" class="level1">
+<h1>Las conclusiones</h1>
+<section id="la-diferencia-es-estadísticamente-significativa-y-es-relevante" class="level2">
+<h2 class="anchored" data-anchor-id="la-diferencia-es-estadísticamente-significativa-y-es-relevante">¿La diferencia es estadísticamente significativa? ¿Y es relevante?</h2>
+<p>Un resultado estadísticamente significativo (p-valor pequeño) indica que es poco probable que la diferencia observada se deba solo al azar, pero no dice nada de lo grande o importante que es. Con muestras muy grandes, diferencias minúsculas resultan significativas; con muestras pequeñas, diferencias importantes pueden no serlo. Por eso hay que mirar siempre el tamaño del efecto.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Confundir “significativo” con “importante”, o interpretar un resultado no significativo como prueba de que no hay efecto (ausencia de evidencia no es evidencia de ausencia).</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Un estudio con 200 000 niños encuentra que los que desayunan cereales tienen un cociente intelectual medio 0,5 puntos mayor, con un p-valor de 0,001. La diferencia es estadísticamente significativa, pero medio punto de CI es irrelevante en la práctica.</li>
+<li>Un ensayo con 20 pacientes no encuentra diferencias significativas entre un fármaco y un placebo. Con tan pocos pacientes el estudio tenía muy poca potencia para detectar un efecto, así que no se puede concluir que el fármaco no funcione.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="se-puede-afirmar-causalidad-o-solo-asociación" class="level2">
+<h2 class="anchored" data-anchor-id="se-puede-afirmar-causalidad-o-solo-asociación">¿Se puede afirmar causalidad o solo asociación?</h2>
+<p>Esta es probablemente la pregunta más importante. Que dos variables estén relacionadas (correlación) no implica que una sea causa de la otra. La relación puede deberse a:</p>
+<ul>
+<li><strong>Una variable de confusión</strong> que influye en ambas.</li>
+<li><strong>Causalidad inversa</strong>: es el efecto el que provoca la supuesta causa.</li>
+<li><strong>El azar</strong>, sobre todo si se han explorado muchas variables.</li>
+</ul>
+<p>Para afirmar causalidad, lo ideal es un <strong>experimento aleatorizado</strong> (por ejemplo, un ensayo clínico), en el que el investigador asigna al azar quién recibe el tratamiento. En los <strong>estudios observacionales</strong> (encuestas, registros, datos administrativos) solo se observa lo que ocurre, y las conclusiones causales requieren mucha más cautela. Hay que fijarse en el lenguaje: “se asocia con” o “está relacionado con” no es lo mismo que “provoca”, “reduce” o “aumenta”.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Afirmar una relación causal que no existe</strong>, lo que puede llevar a recomendaciones o políticas equivocadas: si la causa real es otra, actuar sobre la supuesta causa no tendrá ningún efecto, o lo que es peor, podría tener un efecto adverso.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Confusión</strong>: los días en que se venden más helados hay más ahogamientos. Los helados no provocan ahogamientos: ambos aumentan con el calor.</li>
+<li><strong>Confusión</strong>: “Los bebedores de café tienen más infartos”. Hace décadas, los bebedores de café fumaban más que el resto; el tabaco era el verdadero factor de riesgo.</li>
+<li><strong>Causalidad inversa</strong>: “Las personas que van más al médico tienen peor salud”. No es que ir al médico empeore la salud, sino que las personas enfermas van más al médico.</li>
+<li><strong>Causalidad inversa</strong>: “Los municipios con más policías tienen más delitos”. Probablemente se destinan más policías a donde hay más delitos.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="los-datos-agregados-cuentan-la-misma-historia-que-los-desagregados" class="level2">
+<h2 class="anchored" data-anchor-id="los-datos-agregados-cuentan-la-misma-historia-que-los-desagregados">¿Los datos agregados cuentan la misma historia que los desagregados?</h2>
+<p>Al agrupar datos de grupos distintos puede aparecer una relación que no se da en ninguno de los grupos, o incluso la contraria (paradoja de Simpson). Por otro lado, una relación observada entre grupos (países, regiones, municipios) no tiene por qué darse entre los individuos (falacia ecológica).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Llegar a la conclusión opuesta a la real, o atribuir a las personas características que solo se observan en los grupos.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><p><strong>Paradoja de Simpson</strong>: el hospital A tiene una mortalidad del 18,1 % y el hospital B del 4,3 %. Parece que B es mucho mejor. Pero si se separan los pacientes según la gravedad:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: center;">Hospital A</th>
+<th style="text-align: center;">Hospital B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Casos leves</td>
+<td style="text-align: center;">1 de 100 (1 %)</td>
+<td style="text-align: center;">18 de 900 (2 %)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Casos graves</td>
+<td style="text-align: center;">180 de 900 (20 %)</td>
+<td style="text-align: center;">25 de 100 (25 %)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: center;"><strong>181 de 1000 (18,1 %)</strong></td>
+<td style="text-align: center;"><strong>43 de 1000 (4,3 %)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El hospital A tiene menor mortalidad tanto en casos leves como en graves. Su mortalidad global es mayor solo porque atiende muchos más casos graves.</p></li>
+<li><p><strong>Falacia ecológica</strong>: en las regiones con mayor renta media se vota más a un determinado partido. Eso no implica que las personas con mayor renta voten más a ese partido; podrían ser otros votantes de esas regiones.</p></li>
+</ul>
+</div>
+</div>
+</section>
+<section id="cuántas-comparaciones-se-han-hecho" class="level2">
+<h2 class="anchored" data-anchor-id="cuántas-comparaciones-se-han-hecho">¿Cuántas comparaciones se han hecho?</h2>
+<p>Si se analizan muchas variables o muchos subgrupos, es casi seguro que alguno dará un resultado “significativo” por puro azar (falso positivo). También hay que desconfiar cuando se destacan solo los resultados llamativos y se ocultan los demás.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Publicar como descubrimiento lo que no es más que un falso positivo, que no se reproducirá en otros estudios.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Un estudio analiza la relación entre 20 alimentos y la incidencia de una enfermedad con un nivel de significación del 5 %. Aunque ningún alimento tenga efecto real, la probabilidad de que al menos uno salga significativo es <img src="https://latex.codecogs.com/png.latex?1-0.95%5E%7B20%7D%5Capprox%200.64">. Si el titular es “El brócoli reduce el riesgo de la enfermedad X” y no se menciona que se probaron otros 19 alimentos, el lector no puede valorar el resultado.</p>
+</div>
+</div>
+</section>
+<section id="puede-deberse-a-la-regresión-a-la-media" class="level2">
+<h2 class="anchored" data-anchor-id="puede-deberse-a-la-regresión-a-la-media">¿Puede deberse a la regresión a la media?</h2>
+<p>Cuando se seleccionan casos por tener valores extremos, lo normal es que en la siguiente medición se acerquen a la media, sin que haya intervenido nada. Muchas intervenciones parecen funcionar por este motivo.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Atribuir a una medida o intervención una mejora que se habría producido de todos modos.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Tráfico instala radares en los 50 tramos de carretera que tuvieron más accidentes el año pasado. Al año siguiente los accidentes en esos tramos bajan un 30 %. Parte de esa bajada se habría producido sin radares: esos tramos se eligieron precisamente por haber tenido un año excepcionalmente malo, en parte por azar. Para saber el efecto real de los radares habría que compararlos con tramos similares sin radar.</p>
+</div>
+</div>
+</section>
+<section id="se-pueden-generalizar-las-conclusiones" class="level2">
+<h2 class="anchored" data-anchor-id="se-pueden-generalizar-las-conclusiones">¿Se pueden generalizar las conclusiones?</h2>
+<p>Los resultados de un estudio son válidos para la población y el rango de valores estudiados. Extenderlos a otras poblaciones (de ratones a personas, de un país a otro, de jóvenes a mayores) o fuera del rango observado (extrapolar una tendencia hacia el futuro) es arriesgado.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Aplicar conclusiones a situaciones en las que no son válidas.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Un estudio muestra que una sustancia reduce tumores en ratones. Eso no permite titular “Descubren una sustancia que cura el cáncer”.</li>
+<li>El récord mundial de los 100 metros ha bajado de forma casi lineal durante el último siglo. Si se extrapola la tendencia, algún día se correrían en 0 segundos.</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="la-presentación" class="level1">
+<h1>La presentación</h1>
+<section id="el-gráfico-representa-fielmente-los-datos" class="level2">
+<h2 class="anchored" data-anchor-id="el-gráfico-representa-fielmente-los-datos">¿El gráfico representa fielmente los datos?</h2>
+<p>Un gráfico puede ser técnicamente correcto y aun así inducir a error. Hay que revisar los ejes, las escalas, el periodo elegido y el tipo de gráfico.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Que el lector perciba diferencias o tendencias muy distintas de las reales.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplos
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Eje vertical truncado</strong>: un gráfico de barras en el que el eje empieza en 40 % hace que una diferencia entre un 42 % y un 45 % parezca que una barra es el triple que la otra.</li>
+<li><strong>Elección del periodo</strong>: mostrar la evolución del paro desde el mes en que fue más alto hace que cualquier evolución parezca una mejora.</li>
+<li><strong>Áreas y volúmenes</strong>: si se representa una cantidad que se duplica con un icono al que se le duplica la altura y la anchura, su área se multiplica por cuatro.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="el-titular-dice-lo-mismo-que-los-datos" class="level2">
+<h2 class="anchored" data-anchor-id="el-titular-dice-lo-mismo-que-los-datos">¿El titular dice lo mismo que los datos?</h2>
+<p>Finalmente, hay que comprobar que el titular y el texto no van más allá de lo que permiten afirmar los datos: que no conviertan una asociación en una causa, una estimación en una certeza, o un resultado en una muestra particular en una verdad general.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Advertencia</span>Riesgo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Aunque el análisis sea correcto, el lector se quedará con el mensaje del titular.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Ejemplo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Estudio: “En una muestra de 300 adultos, quienes dormían menos de 6 horas presentaban con más frecuencia sobrepeso”. Titular: “Dormir poco engorda”. El titular convierte una asociación observada en una pequeña muestra en una relación causal general.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="resumen" class="level1">
+<h1>Resumen</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pregunta</th>
+<th style="text-align: left;">Riesgo si no se responde</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">¿De dónde proceden los datos?</td>
+<td style="text-align: left;">Dar credibilidad a fuentes interesadas o no verificables</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿A quién representa la muestra?</td>
+<td style="text-align: left;">Conclusiones no representativas (sesgo de selección)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Cuál es el tamaño de la muestra?</td>
+<td style="text-align: left;">Confundir fluctuaciones aleatorias con hallazgos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Cómo se han medido las variables?</td>
+<td style="text-align: left;">Comparar cifras no comparables</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Faltan datos? ¿Por qué?</td>
+<td style="text-align: left;">Resultados sesgados</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Comparado con qué?</td>
+<td style="text-align: left;">Conclusiones erróneas por usar cifras absolutas o la referencia equivocada</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Riesgo relativo o absoluto?</td>
+<td style="text-align: left;">Exagerar o minimizar efectos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Qué medida resumen se utiliza?</td>
+<td style="text-align: left;">Describir una situación que no es la típica</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Cuánta incertidumbre hay?</td>
+<td style="text-align: left;">Presentar como reales diferencias dentro del margen de error</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Es significativo? ¿Es relevante?</td>
+<td style="text-align: left;">Confundir significación estadística con importancia práctica</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Asociación o causalidad?</td>
+<td style="text-align: left;">Afirmar causalidad sin fundamento</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Agregado o desagregado?</td>
+<td style="text-align: left;">Paradoja de Simpson y falacia ecológica</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Cuántas comparaciones se han hecho?</td>
+<td style="text-align: left;">Publicar falsos positivos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿Puede ser regresión a la media?</td>
+<td style="text-align: left;">Atribuir mejoras a intervenciones que no las causan</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿Se pueden generalizar las conclusiones?</td>
+<td style="text-align: left;">Extrapolar a poblaciones o rangos no estudiados</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">¿El gráfico es fiel a los datos?</td>
+<td style="text-align: left;">Percepción distorsionada de los datos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">¿El titular dice lo mismo que los datos?</td>
+<td style="text-align: left;">Transmitir un mensaje que los datos no respaldan</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+ ]]></description>
+  <category>Estadística</category>
+  <category>Periodismo</category>
+  <guid>https://aprendeconalf.es/post/preguntas-periodismo-datos/</guid>
+  <pubDate>Tue, 13 Oct 2026 22:00:00 GMT</pubDate>
+  <media:content url="https://aprendeconalf.es/post/preguntas-periodismo-datos/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>¡Nueva web!</title>
   <link>https://aprendeconalf.es/post/nueva-web/</link>
