@@ -1,7 +1,13 @@
+- title: "Pain Knowledge and Attitudes of Health Professional Undergraduate Students in Spain: A Cross-Sectional Observational Study"
+  author: "Frederik Kirkegaard Kehlet, María Teresa Linares-Fernández, Juan J. Amer-Cuenca, Josue Fernandez-Carnero, Hector Beltran-Alacreu, Alfredo Sánchez-Alberca, Daniel Pecos-Martín, César Calvo-Lobo, Ángel Luis Rodríguez-Fernández, Cormac G. Ryan, Jagjit Mankelow, Aitor Martín-Pintado-Zugasti"
+  date: 2026-09-23
+  description: "European Journal of Pain (EJP) | Volume 30, Issue 9 | [DOI](https://doi.org/10.1002/ejp.70390)"
+  categories: [Biostatistics, Physiotherapy]
+  path: https://doi.org/10.1002/ejp.70390
 - title: "Clinical-Evolutionary Staging System of Primary Open-Angle Glaucoma Using Optical Coherence Tomography"
   author: "A. Parra-Blesa, A. Sánchez-Alberca, J. J. García-Medina"
   date: 2020-05-15
-  description: "Journal of Clinical Medicine · [DOI](https://doi.org/10.3390/jcm9051530)"
+  description: "Journal of Clinical Medicine | Volume 9, Issue 5, May 2020, Pages 1530-1546 | [DOI](https://doi.org/10.3390/jcm9051530)"
   categories: [Biostatistics, Ophthalmology]
   path: https://doi.org/10.3390/jcm9051530
 - title: "Clasificación por estadios clínico evolutivos del glaucoma primario de ángulo abierto (GPAA) usando valores normalizados obtenidos mediante tomografía de coherencia óptica"
@@ -12,7 +18,7 @@
 - title: "Una nueva taxonomía de colecciones y de funciones de similitud para su comparación"
   author: "A. Sánchez-Alberca"
   date: 2018-01-01
-  description: "Pensamiento Matemático · 5ª Jornada Internacional Matemáticas Everywhere"
+  description: "Pensamiento Matemático | 5ª Jornada Internacional Matemáticas Everywhere"
   categories: [Mathematics]
 - title: "Clasificación por estadios del glaucoma primario de ángulo abierto usando valores normalizados del anillo BMO"
   author: "A. Parra Blesa, A. Sánchez Alberca"
@@ -32,7 +38,7 @@
 - title: "Innovación en la docencia de Estadística con R y rk.Teaching"
   author: "A. Sánchez-Alberca"
   date: 2016-01-01
-  description: "Pensamiento Matemático · Matemáticas Everywhere"
+  description: "Pensamiento Matemático | Matemáticas Everywhere"
   categories: [Education, R, Statistics]
 - title: "Bringing R to non-expert users with the package RKTeaching"
   author: "A. Sánchez Alberca"
@@ -42,7 +48,7 @@
 - title: "Towards a Semantic Catalog of Similarity Measures"
   author: "A. Sánchez-Alberca"
   date: 2014-01-01
-  description: "ITHEA International Journal \"Information Content and Processing\" · I.TECH 2014"
+  description: "ITHEA International Journal \"Information Content and Processing\" | I.TECH 2014"
   categories: [Ontologies]
 - title: "Bioestadística Aplicada con SPSS"
   author: "A. Sánchez-Alberca"
